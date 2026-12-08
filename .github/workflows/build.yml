@@ -40,4 +40,3 @@ jobs:
         with:
           name: hood-transfer-android
           path: build/app/outputs/flutter-apk/app-release.apk
-￼Enter
